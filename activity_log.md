@@ -5,13 +5,10 @@
 
 # NEXT STEPS
 
-- Next session is 7 December 2026
-- New repository to be created for Session 2
-
 # FLAGS
 
 - None
 
-# 2026-11-23
+# 2026-12-01
 
-- Presentation for session 1 completed.
+- Repo created
