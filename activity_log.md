@@ -9,6 +9,99 @@
 
 - None
 
+# 2026-12-02
+
+- Recap - what is R?
+  - kitchen analogy
+    - **kitchen basics**, stove/oven, sink, sharp knife: R [the things that do the work] - this is just a big collection of code
+    - **kitchen counter** and drawers/cupboards: IDE [where you work, organise tools and ingredients, keep things tidy] - this is the interface between the user and the code
+    - **recipe**: your code, saved as a script [written steps that anyone can follow]
+    - **ingredients**: data [Excel, CSV, SPSS files]
+    - **specialist gadgets**, egg boiler, air fryer: functions or packages [extend or add onto base R] - functions might be the specific gadget, let's say a bread knife. A package might be a collection of functions or gadgets. The example here would be a chef's knife roll. Bread knife, chef's knife, paring knife, filleting knife, and a honing steel.
+    - **Yuppichef**, where you get the gadgets: CRAN, Bioconductor, GitHub. The difference is, you aren't actually paying for any of it. 
+    - You then cook the meal
+    - **final plating** to serve: Quarto to create a paper, slides, or a web page
+    - **Recipe book** with dated, annotated edits: Git and GitHub
+
+- Show base R
+  - Just to know about it ... but you're unlikely to interface with the R software directly in the future
+  - Just know that when you use R via another interface, this is running in the background
+
+- Show RStudio
+  - What is it?
+    - Integrated development environment (user interface)
+    - Multiple options, the three main ones are 
+      - VSCode
+      - RStudio
+      - Positron
+  - projects
+    - **What is a project?**
+      - it is just a folder on your laptop that contains a .Rproj file
+      - You always open a project from within RStudio, or by double-clicking on the .Rproj folder
+    - **Why work in projects?**
+  - Why projects?
+    - A folder that holds everything about an analysis
+      - the analysis works the same wherever and whenever it is opened
+      - portability and sharing
+      - clean, separate sessions, with distinct working directories
+      - natural unit for version control
+      - natural unit for environment management (e.g. using renv)
+      - organisation and habit
+        - raw data goes untouched
+    - One time: set global options
+      - Tools ... Global options ... general
+      - Uncheck "Restore .RData into workspace at startup"
+      - Set "Save workspace to .RData on exit" to Never
+    - For another time:
+      my-project/
+      ├── my-project.Rproj
+      ├── data/          # raw data, never edited by hand
+      ├── scripts/       # or just analysis.qmd
+      └── output/        # figures, tables
+      - renv
+        install.packages("renv")
+        renv::init()       # creates a project-local library and renv.lock
+        renv::snapshot()   # record current package versions in renv.lock
+        renv::restore()    # on another machine: install the recorded versions
+        - After renv::init(), install.packages() installs into the project's own library (stored in a cache so copies aren't duplicated across projects), and the project's .Rprofile activates it automatically on opening. This is the renv.lock file from your demo repo.
+  - File ... New Project ... New Directory ... New project ... 
+  - give it a name and browse to where you want to store it
+  - create project
+  - **Three panes**
+  - the basic unit of work is the R script
+    - Files tab ... New file ... R script ... give it a name
+  - **Four panes**
+  - Difference between the console, terminal, and a script
+- just-in-time syntax
+  - function ... something()
+  - small piece of specialised code
+  - there are three types of functions:
+    - **built-in functions** (come standard with R)
+    - **package functions** (they are only available once we've installed and loaded package)
+    - **user-defined functions** (custom functions that a user writes)  
+- Getting help
+  - help()
+  - we've run this in the console
+  - let's keep a record of this by saving it in a script
+    - help() # general help documentation
+    - help("help") # open the help page for a specific named function from a package that is loaded
+    - ?mean # also opens the help page for a specific named function from a package that is loaded
+    - ??mean # searches the help pages of all installed packages for the term (perhaps you don't know the name of the function you're looking for)
+  - comments
+
+
+- install NeuroDataSets
+- load library
+
+# Install and load the NeuroDataSets package
+install.packages("NeuroDataSets")
+library(NeuroDataSets)
+# Explore available datasets or documentation inside the package
+help(package = "NeuroDataSets")
+
+data(pediatric_glioma_tbl_df)
+df <- pediatric_glioma_tbl_df
+
 # 2026-12-01
 
 - Repo created
