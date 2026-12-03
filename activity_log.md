@@ -72,6 +72,8 @@
     - Files tab ... New file ... R script ... give it a name
   - **Four panes**
   - Difference between the console, terminal, and a script
+  - type something into the console
+  - calculations
 - just-in-time syntax
   - function ... something()
   - small piece of specialised code
@@ -88,6 +90,9 @@
     - ?mean # also opens the help page for a specific named function from a package that is loaded
     - ??mean # searches the help pages of all installed packages for the term (perhaps you don't know the name of the function you're looking for)
   - comments
+
+- objects and assignment
+- <- vs =
 
 
 - install NeuroDataSets
