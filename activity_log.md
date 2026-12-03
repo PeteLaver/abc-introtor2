@@ -9,6 +9,36 @@
 
 - None
 
+# 2026-12-03
+
+- real-world analysis
+
+library(tidyverse)
+library(NeuroDataSets)
+data("pediatric_glioma_tbl_df")
+df <- pediatric_glioma_tbl_df
+str(df)
+names(df)
+
+# prespecify the model
+
+table(df$Died)
+table(df$Pathology)
+summary(df$Approx_Tumor_Vol)
+df2 <- df[which(df$Pathology=="GBM"),]
+table(df2$Pathology)
+boxplot(df2$Approx_Tumor_Vol~df2$Died)
+library(beeswarm)
+boxplot(df2$Approx_Tumor_Vol~df2$Died, at = c(1, 2) - 0.15, boxwex = 0.25, col = "lightgray", xlim = c(0.5, 2.5), log="y")
+beeswarm(df2$Approx_Tumor_Vol~df2$Died, at = c(1, 2) + 0.15, add = TRUE, pch = 16, col = c("steelblue", "coral"))
+
+df2$log2_vol <- log2(df2$Approx_Tumor_Vol)
+df2$Died2 <- as.integer(df2$Died=="Dead")
+fit1 <- t.test(log(df2$Approx_Tumor_Vol) ~ Died2, data = df2)
+exp(fit1$estimate[2]-fit1$estimate[1])
+fit2 <- glm(Died2 ~ log2_vol, data = df2, family = binomial)
+broom::tidy(fit2, exponentiate = TRUE, conf.int = TRUE)
+
 # 2026-12-02
 
 - Recap - what is R?
@@ -91,16 +121,16 @@
     - ??mean # searches the help pages of all installed packages for the term (perhaps you don't know the name of the function you're looking for)
   - comments
 
-- objects and assignment
+- **objects and assignment**
 - <- vs =
-
-
+- **packages**
 - install NeuroDataSets
 - load library
 
 # Install and load the NeuroDataSets package
 install.packages("NeuroDataSets")
 library(NeuroDataSets)
+
 # Explore available datasets or documentation inside the package
 help(package = "NeuroDataSets")
 
