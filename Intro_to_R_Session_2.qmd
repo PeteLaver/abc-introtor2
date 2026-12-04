@@ -1,5 +1,5 @@
 ---
-title: "Introduction to R: Why code?"
+title: "Recap on why we code. Hands-on experience."
 subtitle: "ABC Research Meeting 2026, Cape Town"
 author: "Pete Laver"
 date: today
@@ -66,103 +66,6 @@ source("R/gauge.R")
 ```
 
 
-## Personal experience
-
-<br>
-<br>
-
-::: {.fragment}
-::: {.center-container}
-::: {.icon-wrapper}
-{{< mi edit_note size=60px >}}
-:::
-::: {.takehome-card}
-::: {.fragment}
-- Science is hard. 
-:::
-::: {.fragment}
-- We aren't always kind to our future selves. 
-:::
-::: {.fragment}
-- It is even harder to be kind to those who follow us.
-:::
-:::
-:::
-:::
-
-::: {.notes}
-In this session, we're going to go on a journey together before we actually get to R.
-
-Let's start right here in this room. 
-
-Raise your hand if you've ever opened up your own project notes, your notebook, or your lab notebook for an old analysis or project ... and found that you couldn't recreate the results or even the workflow?
-
-Does anyone want to briefly share about that experience?
-
-Now, raise your hand if you've tried to recreate the results or workflow from someone else, but failed to do so. 
-
-Does anyone want to share briefly about that?
-:::
-
-
-
-
-## Scientific credibility
-
-<br>
-<br>
-
-::: {.center-container}
-::: {.icon-wrapper}
-{{< mi spellcheck size=60px >}}
-:::
-::: {.definition-card}
-[credibility]{.def-term} — trust placed in an institution / researcher / group / finding by the scientific community and the public
-:::
-:::
-
-::: {.notes}
-Let's think about the field of scientific research as an institution. For the public to place their trust in science, what percentage of studies do you think should be possible to reproduce or replicate?
-
-Of the study replications and reproductions that have been attempted to date, what percentage do you think have been successful?
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-## Interactive responses
-
-<br>
-<br>
-<br>
-
-```{r}
-#| echo: false
-#| fig-align: center
-#| out-width: "75%"
-library(qrcode)
-qr <- qr_code("https://docs.google.com/forms/d/e/1FAIpQLScoCB8qP_F7_PQibXlbrCcta610dhzCR0mNN62F40K2f-iTGQ/viewform?usp=publish-editor")
-plot(qr)
-```
-
-<center><a href="https://docs.google.com/forms/d/e/1FAIpQLScoCB8qP_F7_PQibXlbrCcta610dhzCR0mNN62F40K2f-iTGQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">https://tinyurl.com/4a3wwxpe</a></center>
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
 
 
 
@@ -234,45 +137,45 @@ African Brain Child | Neurosciences Institute | UCT
 ::: {.mx-cell .fragment fragment-index=1 style="left:600px; top:520px;"}
 :::
 
-::: {.mx-axis-title .fragment fragment-index=2 style="left:500px; top:0; width:200px;"}
+::: {.mx-axis-title .fragment fragment-index=1 style="left:500px; top:0; width:200px;"}
 Data
 :::
-::: {.mx-axis-label .fragment fragment-index=2 style="left:300px; top:35px; width:200px;"}
+::: {.mx-axis-label .fragment fragment-index=1 style="left:300px; top:35px; width:200px;"}
 Same
 :::
-::: {.mx-axis-label .fragment fragment-index=2 style="left:700px; top:35px; width:200px;"}
+::: {.mx-axis-label .fragment fragment-index=1 style="left:700px; top:35px; width:200px;"}
 New
 :::
-::: {.mx-cell2 .fragment fragment-index=2 .fade-in-then-out style="left:200px; top:120px;"}
+::: {.mx-cell2 .fragment fragment-index=1 .fade-in-then-out style="left:200px; top:120px;"}
 :::
 
-::: {.mx-cell2 .fragment fragment-index=2 .fade-in-then-out style="left:600px; top:120px;"}
+::: {.mx-cell2 .fragment fragment-index=1 .fade-in-then-out style="left:600px; top:120px;"}
 :::
 
-::: {.mx-axis-title .fragment fragment-index=3 style="left:0; top:400px; height:200px;"}
+::: {.mx-axis-title .fragment fragment-index=1 style="left:0; top:400px; height:200px;"}
 Analysis /<br>code
 :::
-::: {.mx-axis-label .fragment fragment-index=3 style="left:50px; top:200px; height:100px;"}
+::: {.mx-axis-label .fragment fragment-index=1 style="left:50px; top:200px; height:100px;"}
 Same
 :::
-::: {.mx-axis-label .fragment fragment-index=3 style="left:50px; top:700px; height:100px;"}
+::: {.mx-axis-label .fragment fragment-index=1 style="left:50px; top:700px; height:100px;"}
 New
 :::
-::: {.mx-cell3 .fragment fragment-index=3 .fade-in-then-out style="left:200px; top:120px;"}
+::: {.mx-cell3 .fragment fragment-index=1 .fade-in-then-out style="left:200px; top:120px;"}
 :::
-::: {.mx-cell3 .fragment fragment-index=3 .fade-in-then-out style="left:200px; top:520px;"}
+::: {.mx-cell3 .fragment fragment-index=1 .fade-in-then-out style="left:200px; top:520px;"}
 :::
 
-::: {.mx-cell .fragment fragment-index=4 style="left:200px; top:120px; border: 4px solid #f48c1f;"}
+::: {.mx-cell .fragment fragment-index=1 style="left:200px; top:120px; border: 4px solid #f48c1f;"}
 Same data,<br>same code
 :::
-::: {.mx-cell .fragment fragment-index=5 style="left:600px; top:120px; border: 4px solid #f48c1f;"}
+::: {.mx-cell .fragment fragment-index=1 style="left:600px; top:120px; border: 4px solid #f48c1f;"}
 New data,<br>same code
 :::
-::: {.mx-cell .fragment fragment-index=6 style="left:200px; top:520px; border: 4px solid #f48c1f;"}
+::: {.mx-cell .fragment fragment-index=1 style="left:200px; top:520px; border: 4px solid #f48c1f;"}
 Same data,<br>new code
 :::
-::: {.mx-cell .fragment fragment-index=7 style="left:600px; top:520px; border: 4px solid #f48c1f;"}
+::: {.mx-cell .fragment fragment-index=1 style="left:600px; top:520px; border: 4px solid #f48c1f;"}
 New data,<br>new code
 :::
 
@@ -280,30 +183,30 @@ New data,<br>new code
 <!-- Step 2: cards move into the matrix one at a time (fragment-index 5-8) -->
 <!-- --dx / --dy = target position minus starting position -->
 
-::: {.mx-axis-title .fragment fragment-index=8 style="left:1110px; top:0; width:200px;"}
+::: {.mx-axis-title .fragment fragment-index=1 style="left:1110px; top:0; width:200px;"}
 Result
 :::
 
-::: {.mx-slot .fragment fragment-index=9 style="left:1060px; top:90px;"}
-::: {.mx-card .fragment .mx-move fragment-index=15 style="--dx:-810px; --dy:580px; background:#c45426;"}
+::: {.mx-slot .fragment fragment-index=1 style="left:1060px; top:90px;"}
+::: {.mx-card .fragment .mx-move fragment-index=1 style="--dx:-810px; --dy:580px; background:#c45426;"}
 Robust
 :::
 :::
 
-::: {.mx-slot .fragment fragment-index=10 style="left:1060px; top:310px;"}
-::: {.mx-card .fragment .mx-move fragment-index=14 style="--dx:-410px; --dy:-35px; background:#ffb217;"}
+::: {.mx-slot .fragment fragment-index=1 style="left:1060px; top:310px;"}
+::: {.mx-card .fragment .mx-move fragment-index=1 style="--dx:-410px; --dy:-35px; background:#ffb217;"}
 Replicable
 :::
 :::
 
-::: {.mx-slot .fragment fragment-index=11 style="left:1060px; top:530px;"}
-::: {.mx-card .fragment .mx-move fragment-index=13 style="--dx:-810px; --dy:-255px; background:#2d2d2e;"}
+::: {.mx-slot .fragment fragment-index=1 style="left:1060px; top:530px;"}
+::: {.mx-card .fragment .mx-move fragment-index=1 style="--dx:-810px; --dy:-255px; background:#2d2d2e;"}
 Reproducible
 :::
 :::
 
-::: {.mx-slot .fragment fragment-index=12 style="left:1060px; top:750px;"}
-::: {.mx-card .fragment .mx-move fragment-index=16 style="--dx:-410px; --dy:-80px; background:#b3382b;"}
+::: {.mx-slot .fragment fragment-index=1 style="left:1060px; top:750px;"}
+::: {.mx-card .fragment .mx-move fragment-index=1 style="--dx:-410px; --dy:-80px; background:#b3382b;"}
 Generalizable
 :::
 :::
@@ -332,19 +235,10 @@ African Brain Child | Neurosciences Institute | UCT
 
 :::: {.columns}
 
-::: {.column width="50%"}
+::: {.column width="100%"}
 ::: {.fragment data-gauge="plotIoannidis2009"}
 ```{r}
 live_gauge("plotIoannidis2009")
-```
-:::
-:::
-
-
-::: {.column width="50%"}
-::: {.fragment data-gauge="plotIoannidis2009you"}
-```{r}
-live_gauge("plotIoannidis2009you")
 ```
 :::
 :::
@@ -384,18 +278,10 @@ African Brain Child | Neurosciences Institute | UCT
 
 :::: {.columns}
 
-::: {.column width="50%"}
+::: {.column width="100%"}
 ::: {.fragment data-gauge="plotPrinz2011"}
 ```{r}
 live_gauge("plotPrinz2011")
-```
-:::
-:::
-
-::: {.column width="50%"}
-::: {.fragment data-gauge="plotPrinz2011you"}
-```{r}
-live_gauge("plotPrinz2011you")
 ```
 :::
 :::
@@ -436,18 +322,10 @@ African Brain Child | Neurosciences Institute | UCT
 
 :::: {.columns}
 
-::: {.column width="50%"}
+::: {.column width="100%"}
 ::: {.fragment data-gauge="plotBegley2012"}
 ```{r}
 live_gauge("plotBegley2012")
-```
-:::
-:::
-
-::: {.column width="50%"}
-::: {.fragment data-gauge="plotBegley2012you"}
-```{r}
-live_gauge("plotBegley2012you")
 ```
 :::
 :::
@@ -517,68 +395,7 @@ African Brain Child | Neurosciences Institute | UCT
 
 
 
-## Replicability, other fields
 
-47 papers, scoping review (health sciences, economics, biomedicine, education)<br>
-<b>Mixed data</b> (20% re-analysis, ~80% some new trials)<br>
-<b>Mixed code</b> (some re-analysis, some adapted protocols)
-
-
-:::: {.columns}
-
-::: {.column width="25%"}
-::: {.fragment data-gauge="plotCobey2023health"}
-```{r}
-live_gauge("plotCobey2023health")
-```
-:::
-:::
-
-::: {.column width="25%"}
-::: {.fragment data-gauge="plotCobey2023economics"}
-```{r}
-live_gauge("plotCobey2023economics")
-```
-:::
-:::
-
-::: {.column width="25%"}
-::: {.fragment data-gauge="plotCobey2023biomedicine"}
-```{r}
-live_gauge("plotCobey2023biomedicine")
-```
-:::
-:::
-
-::: {.column width="25%"}
-::: {.fragment data-gauge="plotCobey2023education"}
-```{r}
-live_gauge("plotCobey2023education")
-```
-:::
-:::
-::::
-
-
-::: {.reference-container}
-::: {.icon-wrapper}
-{{< mi article size=60px >}}
-:::
-::: {.reference-card}
-Cobey, KD et al. (2023) Epidemiological characteristics and prevalence rates of research reproducibility across disciplines: A scoping review of articles published in 2018-2019 <em><b>eLife 12</b></em>:e78518. https://doi.org/10.7554/eLife.78518 
-:::
-:::
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
 
 
 
@@ -636,68 +453,6 @@ African Brain Child | Neurosciences Institute | UCT
 
 
 
-## >1,500 scientists, by field
-
-::: {.fullimage-container}
-::: {.fragment}
-![](images/baker_failed.png)
-:::
-:::
-
-::: {.reference-container}
-::: {.icon-wrapper}
-{{< mi article size=60px >}}
-:::
-::: {.reference-card}
-Baker, M. 1,500 scientists lift the lid on reproducibility. <em><b>Nature 533</b></em>, 452–454 (2016). https://doi.org/10.1038/533452a
-:::
-:::
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-
-
-## What contributes to the problem?
-
-::: {.fullimage-container}
-::: {.fragment}
-![](images/baker_factors.png)
-:::
-:::
-
-::: {.reference-container}
-::: {.icon-wrapper}
-{{< mi article size=60px >}}
-:::
-::: {.reference-card}
-Baker, M. 1,500 scientists lift the lid on reproducibility. <em><b>Nature 533</b></em>, 452–454 (2016). https://doi.org/10.1038/533452a
-:::
-:::
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
 
 
 
@@ -717,169 +472,116 @@ African Brain Child | Neurosciences Institute | UCT
 
 ::: {.column width="25%"}
 
-::: {.fragment}
 <b>Statistics, design</b>
-:::
-::: {.fragment}
+
 - [Low statistical power]{.cause data-prevent="5" data-mitigate="3"}
-:::
-::: {.fragment}
+
 - [Researcher degrees of freedom / analytic flexibility]{.cause data-expose="1 2 8" data-mitigate="3"}
-:::
-::: {.fragment}
+
 - [<em>p</em>-hacking]{.cause data-mitigate="3"}
-:::
-::: {.fragment}
+
 - [HARKing]{.cause data-prevent="3" data-expose="2 8"}
-:::
-::: {.fragment}
+
 - [Misuse and misinterpretation of <em>p</em>-values]{.cause data-mitigate="5"}
-:::
-::: {.fragment}
+
 - [Pseudoreplication]{.cause data-expose="1 8" data-prevent="5"}
-:::
-::: {.fragment}
+
 - [Unit-of-analysis errors]{.cause data-expose="1 8" data-prevent="5"}
-:::
-::: {.fragment}
+
 - [Low prior probability]{.cause data-mitigate="5"}
-:::
-::: {.fragment}
+
 - [Analytic variability]{.cause data-expose="1 8" data-mitigate="5"}
-:::
-::: {.fragment}
+
 <b>Publication, reporting</b>
-:::
-::: {.fragment}
+
 - [File drawer problem]{.cause data-mitigate="3 6"}
-:::
 
 :::
 
 ::: {.column width="25%"}
 
-::: {.fragment}
 - [Publication bias]{.cause data-mitigate="3 6"}
-:::
-::: {.fragment}
+
 - [Outcome switching]{.cause data-prevent="3" data-expose="2 8"}
-:::
-::: {.fragment}
+
 - [Selective outcome reporting]{.cause data-prevent="3" data-mitigate="5"}
-:::
-::: {.fragment}
+
 - [Spin & positive-result inflation]{.cause data-mitigate="3 5"}
-:::
-::: {.fragment}
+
 - [Reporting errors]{.cause data-prevent="1 8" data-expose="4"}
-:::
-::: {.fragment}
+
 - [Insufficient methodological detail]{.cause data-mitigate="1 4 5 8"}
-:::
-::: {.fragment}
+
 <b>Incentives, culture</b>
-:::
-::: {.fragment}
+
 - [Publish or perish]{.cause data-mitigate="6"}
-:::
-::: {.fragment}
+
 - [Novelty bias]{.cause data-mitigate="3 6"}
-:::
-::: {.fragment}
+
 - [Questionable research practices]{.cause data-mitigate="6"}
-:::
-::: {.fragment}
+
 - [Fraud]{.cause data-expose="4 8"}
-:::
-::: {.fragment}
+
 - [Poor training & mentoring]{.cause data-mitigate="6"}
-:::
 
 :::
 
 ::: {.column width="25%"}
 
-
-::: {.fragment}
 <b>Transparency, infrastructure</b>
-:::
-::: {.fragment}
+
 - [Data & code not shared]{.cause data-prevent="4 8"}
-:::
-::: {.fragment}
+
 - [Code that doesn't run]{.cause data-mitigate="2 8" data-expose="4"}
-:::
-::: {.fragment}
+
 - [Undocumented analysis steps]{.cause data-prevent="1 2 8"}
-:::
-::: {.fragment}
+
 - [Manual, untraceable edits]{.cause data-prevent="1 8"}
-:::
-::: {.fragment}
+
 - [Quality of materials & reagents]{.cause data-mitigate="4 8"}
-:::
-::: {.fragment}
+
 <b>Other</b>
-:::
-::: {.fragment}
+
 - [Poor measurement validity]{.cause data-gap="7"}
-:::
-::: {.fragment}
+
 - [Weak theory]{.cause data-gap="7"}
-:::
-::: {.fragment}
+
 - [Hidden / lurking variables (confounders)]{.cause data-mitigate="5"}
-:::
-::: {.fragment}
+
 - [True heterogeneity]{.cause data-gap="7"}
-:::
 
 :::
 
 ::: {.column width="25%"}
 
-
-::: {.fragment}
 <b>Solutions</b>
-:::
-::: {.fragment}
+
 1. [Analysis as code]{.cause data-sol="1 8"}
-:::
-::: {.fragment}
+
 2. [Version control & env. mgt.]{.cause data-sol="2 8"}
-:::
-::: {.fragment}
+
 3. [Preregistration]{.cause data-sol="3"}
-:::
-::: {.fragment}
+
 4. [Open data, code, materials]{.cause data-sol="4 8"}
-:::
-::: {.fragment}
+
 5. [Better design, statistics, reporting]{.cause data-sol="5"}
-:::
-::: {.fragment}
+
 6. [Culture, incentives, training]{.cause data-sol="6"}
-:::
-::: {.fragment}
+
 7. [Other]{.cause data-sol="7"}
-:::
-::: {.fragment}
+
 <br>
 <br>
 <b>Impact</b>
-:::
-::: {.fragment}
+
 [Prevents]{.cause data-prevent="1 2 3 4 5 6 7 8"}
-:::
-::: {.fragment}
+
 [Mitigates]{.cause data-mitigate="1 2 3 4 5 6 7 8"}
-:::
-::: {.fragment}
+
 [Exposes]{.cause data-expose="1 2 3 4 5 6 7 8"}
-:::
-::: {.fragment}
+
 [Needs other work]{.cause data-gap="1 2 3 4 5 6 7 8"}
-:::
+
 ::: {.hl-step .fragment .current-visible data-sol="1"}
 :::
 ::: {.hl-step .fragment .current-visible data-sol="2"}
@@ -1200,10 +902,6 @@ row_bar("plotmetaanalysis")
 :::
 
 
-
-
-
-
 :::
 :::
 
@@ -1251,33 +949,28 @@ African Brain Child | Neurosciences Institute | UCT
 row_bar("plotanalysisascode")
 ```
 
-::: {.fragment}
+
 ::: {.center-container}
 ::: {.icon-wrapper}
 {{< mi edit_note size=60px >}}
 :::
 ::: {.takehome-card}
-::: {.fragment}
+
 - Be kind the 'future you'
-:::
-::: {.fragment}
+
 - Open science. Transparency
-:::
-::: {.fragment}
+
 - Scalability
-:::
-::: {.fragment}
+
 - Collaboration
-:::
-::: {.fragment}
+
 - Automation
-:::
-::: {.fragment}
+
 - Some problems specific to point-and-click workflows
+
 :::
 :::
-:::
-:::
+
 
 ::: {.notes}
 One part of the solution is have analysis be conducted using code which is stored, shared, version controlled, and correctly annotated.
@@ -1297,40 +990,23 @@ African Brain Child | Neurosciences Institute | UCT
 
 :::: {.columns}
 
-::: {.column width="50%"}
-::: {.fragment}
+::: {.column width="25%"}
+:::
+::: {.column width="25%"}
+
 ![](images/sept1_gene.png){width=80%}
-:::
+
 :::
 
-::: {.column width="50%"}
-::: {.fragment}
+::: {.column width="25%"}
+
 ![](images/sept1_date.png){width=80%}
-:::
-:::
 
+:::
+::: {.column width="25%"}
+:::
 
 ::::
-
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-
-
-## Gene name errors 2
 
 
 ::: {.reference-container}
@@ -1345,7 +1021,7 @@ African Brain Child | Neurosciences Institute | UCT
 
 
 ::: {.notes}
-Excel gene-name errors (e.g., SEPT2 became a date) affected about 1 in 5 genomics papers with supplementary gene lists (Ziemann et al., 2016)
+Human Genome Organization (HUGO). HUGO Gene Nomenclature Committee (HGNC). Changed 27 gene names. Excel gene-name errors (e.g., SEPT2 became a date) affected about 1 in 5 genomics papers with supplementary gene lists (Ziemann et al., 2016)
 :::
 
 ![](images/image8.png){.absolute top="5" right="40" width="200"}
@@ -1356,39 +1032,6 @@ African Brain Child | Neurosciences Institute | UCT
 
 
 
-
-
-## Gene name errors 3
-
-:::: {.columns}
-
-::: {.column width="100%"}
-::: {.fragment}
-![](images/bruford_et_al_2020.png){width=50% fig-align="center"}
-:::
-:::
-::::
-
-
-::: {.reference-container}
-::: {.icon-wrapper}
-{{< mi article size=60px >}}
-:::
-::: {.reference-card}
-Bruford, E.A., Braschi, B., Denny, P. <em>et al</em>. Guidelines for human gene nomenclature. <em><b>Nat Genet 52</b></em>, 754–758 (2020). https://doi.org/10.1038/s41588-020-0669-3
-:::
-:::
-
-
-::: {.notes}
-Human Genome Organization (HUGO). HUGO Gene Nomenclature Committee (HGNC). Changed 27 gene names.
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
 
 
 
@@ -1396,27 +1039,24 @@ African Brain Child | Neurosciences Institute | UCT
 
 ## COVID and NHS contact tracing
 
-::: {.fragment}
+
 ::: {.center-container}
 ::: {.icon-wrapper}
 {{< mi edit_note size=60px >}}
 :::
 ::: {.takehome-card}
-::: {.fragment}
+
 - CSV file conversion
-:::
-::: {.fragment}
+
 - ~16,000 positive COVID cases missed
-:::
-::: {.fragment}
+
 - Contact tracing for ~50,000 people delayed
-:::
-::: {.fragment}
+
 - Transmission believed to be flat
+
 :::
 :::
-:::
-:::
+
 
 ::: {.notes}
 
@@ -1437,9 +1077,9 @@ African Brain Child | Neurosciences Institute | UCT
 
 
 ::: {.fullimage-container}
-::: {.fragment}
+
 ![](images/rr_error.png)
-:::
+
 :::
 
 
@@ -1470,58 +1110,28 @@ African Brain Child | Neurosciences Institute | UCT
 
 
 
-## Economics and austerity measures 2
-
-
-::: {.reference-container}
-::: {.icon-wrapper}
-{{< mi article size=60px >}}
-:::
-::: {.reference-card}
-- Carmen M. Reinhart & Kenneth S. Rogoff, 2010. Growth in a Time of Debt, <em><b>American Economic Review 100</b></em>(2), p. 573-578
-- Herndon, Thomas, Ash, Michael and Pollin, Robert, (2014), Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff, <em><b>Cambridge Journal of Economics, 38</b></em>, issue 2, p. 257-279
-:::
-:::
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
 
 
 
 
 ## Why NOT code?
 
-::: {.fragment}
+
 ::: {.center-container}
 ::: {.icon-wrapper}
 {{< mi edit_note size=60px >}}
 :::
 ::: {.takehome-card}
-::: {.fragment}
+
 - Investment of time
-:::
-::: {.fragment}
+
 - Dedicated workflows and infrastructure
-:::
-::: {.fragment}
+
 - Collaborators use Excel or SPSS
+
 :::
 :::
-:::
-:::
+
 
 ::: {.notes}
 There are legitimate reasons that prevent people from learning to code or adopting the general practice.
@@ -1538,27 +1148,24 @@ African Brain Child | Neurosciences Institute | UCT
 
 ## What can code NOT fix?
 
-::: {.fragment}
+
 ::: {.center-container}
 ::: {.icon-wrapper}
 {{< mi edit_note size=60px >}}
 :::
 ::: {.takehome-card}
-::: {.fragment}
+
 - Poor study design
-:::
-::: {.fragment}
+
 - Poor data
-:::
-::: {.fragment}
+
 - Unshared data
-:::
-::: {.fragment}
+
 - Wrong code
+
 :::
 :::
-:::
-:::
+
 
 ::: {.notes}
 There are legitimate reasons that prevent people from learning to code or adopting the general practice.
@@ -1580,33 +1187,28 @@ African Brain Child | Neurosciences Institute | UCT
 <br>
 <br>
 
-::: {.fragment}
+
 ::: {.center-container}
 ::: {.icon-wrapper}
 {{< mi edit_note size=60px >}}
 :::
 ::: {.takehome-card}
-::: {.fragment}
+
 - Just 1 of many options. In many cases, R isn't the best
-:::
-::: {.fragment}
+
 - Documentation
-:::
-::: {.fragment}
+
 - Many peer-reviewed packages and functions
-:::
-::: {.fragment}
+
 - Open-source
-:::
-::: {.fragment}
+
 - Community and support
-:::
-::: {.fragment}
+
 - What is the norm in your field?
+
 :::
 :::
-:::
-:::
+
 
 ::: {.notes}
 R is one of many options for data analysis. Globally, python is more popular, particularly with people who have a computer science background or who are doing machine learning. R is more popular in academic circles (though python is catching up). Other options like Julia and Matlab are more niche but may be the best options for a specific application. R is particularly good because many of the functions, packages, and algorithms available have associated peer reviewed publications. The code is also open source, so one can verify internals if one wants to. All packages have documentation. There is a wide base of community support and some commercial support (like Posit). R is also particularly good for research-grade graphics.
@@ -1634,11 +1236,14 @@ African Brain Child | Neurosciences Institute | UCT
 
 :::: {.eco-stage}
 
+::: {.column width="12.5%"}
+:::
+
 ::: {.column width="75%"}
 
 ::: {.eco-stack}
 
-::: {.fragment}
+
 ::: {.eco-layer data-flow="2"}
 ::: {.eco-q}
 Who helps, and who maintains it?
@@ -1650,9 +1255,9 @@ Who helps, and who maintains it?
 R Core Team, Stack Overflow, rOpenSci, user groups, GitHub issues, Posit Community, Posit
 :::
 :::
-:::
 
-::: {.fragment}
+
+
 ::: {.eco-layer data-flow="3 6"}
 ::: {.eco-q}
 What runs my instructions?
@@ -1664,9 +1269,9 @@ What runs my instructions?
 R Language and compiler. The engine that does the computation. Desktop, cloud, UCT HPC.
 :::
 :::
-:::
+
   
-::: {.fragment}
+
 ::: {.eco-layer data-flow="2 6"}
 ::: {.eco-q}
 Where do I work?
@@ -1678,9 +1283,9 @@ Where do I work?
 IDE: RStudio, Positron, VS Code, desktop or cloud
 :::
 :::
-:::
+
   
-::: {.fragment}
+
 ::: {.eco-layer data-flow="2"}
 ::: {.eco-q}
 What does my work get saved in?
@@ -1692,9 +1297,9 @@ What does my work get saved in?
 Scripts or text files (.R, .qmd)
 :::
 :::
-:::
+
   
-::: {.fragment}
+
 ::: {.eco-layer data-flow="3"}
 ::: {.eco-q}
 What can I do beyond the basics?
@@ -1706,9 +1311,9 @@ What can I do beyond the basics?
 Packages, CRAN, Bioconductor, GitHub
 :::
 :::
-:::
+
   
-::: {.fragment}
+
 ::: {.eco-layer data-flow="1"}
 ::: {.eco-q}
 Where does the information come from?
@@ -1720,9 +1325,9 @@ Where does the information come from?
 UCT RDS, CSV, Excel, SPSS, databases, APIs
 :::
 :::
-:::
+
   
-::: {.fragment}
+
 ::: {.eco-layer data-flow="4"}
 ::: {.eco-q}
 How does it become a paper or talk?
@@ -1734,9 +1339,9 @@ How does it become a paper or talk?
 Quarto, Markdown, Typst/LaTeX, Pandoc, Shiny
 :::
 :::
-:::
+
   
-::: {.fragment}
+
 ::: {.eco-layer data-flow="2 5"}
 ::: {.eco-q}
 Where does it live, and who sees it?
@@ -1748,7 +1353,7 @@ Where does it live, and who sees it?
 Git, GitHub, OSF/Zenodo, Shiny, Docker
 :::
 :::
-:::
+
 
 
 :::
@@ -1788,6 +1393,9 @@ To start, you need only two layers
 
 :::
 
+::: {.column width="12.5%"}
+:::
+
 ::::  
 
 ::::
@@ -1795,227 +1403,6 @@ To start, you need only two layers
 
 
 
-
-
-## R ecosystem
-
-::: {.fragment}
-::: {.center-container}
-::: {.icon-wrapper}
-{{< mi edit_note size=60px >}}
-:::
-::: {.takehome-card}
-- <b>"Base" R</b>
-  - https://www.r-project.org/
-
-  - https://www.rousseeuwprize.org/2026/laureates
-- <b>Package repositories</b>
-  - https://cran.r-project.org/
-
-  - https://www.bioconductor.org/
-- <b>Commercial partner</b>
-  - https://posit.co/
-- <b>Presentation layer</b>
-  - https://shiny.posit.co/
-
-  - https://rmarkdown.rstudio.com/
-
-  - https://quarto.org/
-- <b>Integrated development environment (IDE)</b>
-  - https://posit.co/products/ide/positron
-
-  - https://posit.co/products/open-source/rstudio
-- <b>Code sharing and version control</b>
-  - https://github.com/
-
-:::
-:::
-:::
-
-::: {.notes}
-R fits well into a broader ecosystem whereby analysis code (R) sits alongside presentation code (LaTeX, Quarto, md, etc) so that code, output, text, figures all sit within a single document that can produce reports, journal articles, presentations, web pages, and several other output formats.
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-## Live presentation
-
-<br>
-<br>
-<br>
-
-```{r}
-#| echo: false
-#| fig-align: center
-#| out-width: "75%"
-library(qrcode)
-qr <- qr_code("https://petelaver.github.io/abc-introtor1/")
-plot(qr)
-```
-
-
-
-<center><a href="https://petelaver.github.io/abc-introtor1/" target="_blank" rel="noopener noreferrer">https://petelaver.github.io/abc-introtor1/</a></center>
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-## Public Github repository
-
-<br>
-<br>
-<br>
-
-```{r}
-#| echo: false
-#| fig-align: center
-#| out-width: "75%"
-library(qrcode)
-qr <- qr_code("https://github.com/PeteLaver/abc-introtor1")
-plot(qr)
-```
-
-
-
-<center><a href="https://github.com/PeteLaver/abc-introtor1" target="_blank" rel="noopener noreferrer">https://github.com/PeteLaver/abc-introtor1</a></center>
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-
-## Next steps: download and install R
-
-<br>
-<br>
-<br>
-
-```{r}
-#| echo: false
-#| fig-align: center
-#| out-width: "75%"
-library(qrcode)
-qr <- qr_code("https://www.r-project.org/")
-plot(qr)
-```
-
-
-
-<center><a href="https://www.r-project.org/" target="_blank" rel="noopener noreferrer">https://www.r-project.org/</a></center>
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-## Next steps: download and install RStudio (IDE)
-
-<br>
-<br>
-<br>
-
-```{r}
-#| echo: false
-#| fig-align: center
-#| out-width: "75%"
-library(qrcode)
-qr <- qr_code("https://posit.co/products/open-source/rstudio")
-plot(qr)
-```
-
-
-
-<center><a href="https://posit.co/products/open-source/rstudio" target="_blank" rel="noopener noreferrer">https://posit.co/products/open-source/rstudio</a></center>
-
-
-::: {.notes}
-
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
-
-
-
-
-
-
-
-## Next steps: next session
-
-::: {.fragment}
-::: {.center-container}
-::: {.icon-wrapper}
-{{< mi edit_note size=60px >}}
-:::
-::: {.takehome-card}
-
-<center><b>07/12/2026</b></center><br><br>
-
-::: {.fragment}
-- Please come with your laptop, with R and RStudio installed
-:::
-::: {.fragment}
-- Please come and see me before then if you get stuck or need help with the installation
-:::
-
-:::
-:::
-:::
-
-::: {.notes}
-.
-:::
-
-![](images/image8.png){.absolute top="5" right="40" width="200"}
-
-::: footer
-African Brain Child | Neurosciences Institute | UCT
-:::
 
 
 

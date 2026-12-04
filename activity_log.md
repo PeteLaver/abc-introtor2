@@ -102,7 +102,8 @@ broom::tidy(fit2, exponentiate = TRUE, conf.int = TRUE)
     - Files tab ... New file ... R script ... give it a name
   - **Four panes**
   - Difference between the console, terminal, and a script
-  - type something into the console
+  - type something into the console, hit enter
+  - type something into the script, highlight and RUN or ctrl enter
   - calculations
 - just-in-time syntax
   - function ... something()
