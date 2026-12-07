@@ -1400,12 +1400,44 @@ To start, you need only two layers
 
 ::::
 
+![](images/image8.png){.absolute top="5" right="40" width="200"}
 
 
 
 
 
 
+## Hands-on with R
+
+<br>
+<br>
+
+
+::: {.center-container}
+::: {.icon-wrapper}
+{{< mi edit_note size=60px >}}
+:::
+::: {.takehome-card}
+
+- **https://tinyurl.com/59w6vv8r**
+
+- https://github.com/PeteLaver/abc-introtor2/blob/main/demo.R
+
+:::
+:::
+
+
+
+
+::: {.notes}
+R is one of many options for data analysis. Globally, python is more popular, particularly with people who have a computer science background or who are doing machine learning. R is more popular in academic circles (though python is catching up). Other options like Julia and Matlab are more niche but may be the best options for a specific application. R is particularly good because many of the functions, packages, and algorithms available have associated peer reviewed publications. The code is also open source, so one can verify internals if one wants to. All packages have documentation. There is a wide base of community support and some commercial support (like Posit). R is also particularly good for research-grade graphics.
+:::
+
+![](images/image8.png){.absolute top="5" right="40" width="200"}
+
+::: footer
+African Brain Child | Neurosciences Institute | UCT
+:::
 
 
 
