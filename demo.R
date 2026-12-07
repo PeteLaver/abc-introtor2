@@ -3,11 +3,11 @@
 
 # install.packages("NeuroDataSets")
 # install.packages("beeswarm")
-# install.packages("broom")
+
 
 library(NeuroDataSets)
 library(beeswarm)
-library(broom)
+
 
 # data ----
 
