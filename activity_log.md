@@ -5,6 +5,15 @@
 
 # NEXT STEPS
 
+- pick up next session from the start of demo.R
+- show how a paper can be rendered for different journal formats (preprint, review, etc.)
+- cheatsheet for basic R syntax
+  - https://rstudio.github.io/cheatsheets/base-r.pdf
+  - https://cran.r-project.org/doc/contrib/Short-refcard.pdf
+- check items missed from the activity log below 
+  - e.g. help functions
+
+
 # FLAGS
 
 - None
