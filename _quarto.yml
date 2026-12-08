@@ -1,0 +1,11 @@
+project:
+  title: "Demonstration of a paper"
+
+bibliography: dummy.bib
+
+profile:
+  default: elsevier-final
+
+execute:
+  echo: false
+  warning: false

@@ -1,0 +1,10 @@
+$if(review)$
+\usepackage{lineno}
+\linenumbers
+\usepackage{setspace}
+\doublespacing
+$endif$
+
+\title{$title$$if(subtitle)$\\[0.5em]\large $subtitle$$endif$}
+\author{$for(author)$$author.name$$sep$ \and $endfor$}
+\date{$date$}

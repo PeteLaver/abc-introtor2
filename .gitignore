@@ -13,3 +13,6 @@ renv/staging/
 # Docker
 docker/*.log
 .docker-temp/
+
+/.quarto/
+**/*.quarto_ipynb

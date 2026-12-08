@@ -9,6 +9,31 @@
 
 - None
 
+# 2026-12-08
+
+- Mock paper:
+  - The content is in paper.qmd
+  - styling is achieved by using a journal profile:
+    - _quarto-elsevier-final.yml
+    - _quarto-elsevier-review.yml
+    - _quarto-plos-final.yml
+    - _quarto-plos-review.yml
+  - and coordinated via
+    - _quarto.yml
+  - in terminal, render the file as follows:
+    - quarto render paper.qmd --to pdf # this just gives the standard quarto styling
+    - quarto render paper.qmd --profile elsevier-review
+    - quarto render paper.qmd --profile elsevier-final
+    - quarto render paper.qmd --profile plos-review
+    - quarto render paper.qmd --profiel plos-final
+  - or create your own in-house style
+    - quarto create extension journal
+    - name it
+    - move the folder created in the _extensions folder to the main _extensions folder of the project and the quarto-journals folder within that
+    - move the template.qmd and the .bib to the main project folder
+    - it can now be rendered directly
+    - lots of work on the template files needed before it is usable
+
 # 2026-12-03
 
 - real-world analysis

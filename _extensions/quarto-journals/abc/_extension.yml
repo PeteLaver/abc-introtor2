@@ -1,0 +1,32 @@
+title: Internal Report
+author: African Brain Child Initiative
+version: 1.0.0
+quarto-required: ">=1.9.0"
+
+contributes:
+  formats:
+    common:
+      number-sections: true
+      toc: false
+
+    pdf:
+      pdf-engine: xelatex
+      cite-method: natbib
+      biblio-style: plainnat
+      format-resources:
+        - inhouse.cls
+        - logo.png
+      template-partials:
+        - partials/title.tex
+        - partials/before-body.tex
+      include-in-header:
+        - partials/header.tex
+      classoption: [11pt]
+
+    html:
+      theme: [cosmo, styles.css]
+      template-partials:
+        - partials/title-block.html
+
+    docx:
+      reference-doc: template.docx

@@ -1,0 +1,8 @@
+format:
+  elsevier-pdf:
+    output-file: paper-elsevier-final
+    keep-tex: true
+    journal:
+      name: "Journal of Demonstrations"
+      formatting: preprint     # preprint | review | doubleblind
+      cite-style: authoryear       # number | authoryear | ...

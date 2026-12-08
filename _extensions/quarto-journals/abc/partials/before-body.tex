@@ -1,0 +1,8 @@
+\begin{titlepage}
+  \includegraphics[width=4cm]{logo.png}\par
+  {\Huge\bfseries $title$\par}
+  $if(report-number)$Report no. $report-number$\par$endif$
+  $if(department)$$department$\par$endif$
+  $for(author)$$author.name$$sep$, $endfor$\par
+  $date$
+\end{titlepage}

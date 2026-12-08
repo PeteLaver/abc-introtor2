@@ -1,0 +1,4 @@
+format:
+  plos-pdf:
+    output-file: paper-plos-final
+    keep-tex: true

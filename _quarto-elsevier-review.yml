@@ -1,0 +1,6 @@
+format:
+  elsevier-pdf:
+    keep-tex: true
+    output-file: paper-elsevier-review
+    journal:
+      formatting: review

@@ -1,0 +1,10 @@
+format:
+  plos-pdf:
+    keep-tex: true
+    output-file: paper-plos-review
+    include-in-header:
+      text: |
+        \usepackage{lineno}
+        \linenumbers
+        \usepackage{setspace}
+        \doublespacing

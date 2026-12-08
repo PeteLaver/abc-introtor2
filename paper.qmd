@@ -1,12 +1,129 @@
 ---
-title: "Introduction to R: Why code?"
-subtitle: "ABC Research Meeting 2026, Cape Town"
-author: "Pete Laver"
+title: "Demonstration of a paper"
+subtitle: "ABC Research Meeting 2027, Cape Town"
+author:
+  - name: An Author
+    email: an.author@example.org
+    corresponding: true
+    affiliations:
+      - ref: aff1
+      - ref: aff2
+      - ref: aff3
+  - name: Someone Else
+    email: someone.else@zoot.org
+    corresponding: false
+    affiliations:
+      - ref: aff2
+  - name: Who Dat
+    email: who.dat@muso.org
+    corresponding: false
+    affiliations:
+      - ref: aff3
+affiliations:
+  - id: aff1
+    name: University of Example
+    city: Zoot City
+    country: Edge Case
+  - id: aff2
+    name: Ziggle University
+    city: Robo Enclave
+    country: Outer Stratum
+  - id: aff3
+    name: Museum of The Sun
+    city: Utricity
+    country: Louden
 date: today
-
-format:
-  pdf: default
-  elsevier-pdf:
-  # plos-pdf:
-    keep-tex: true
+abstract: |
+  Elit dictum nisl nisl, non nisi condimentum tempor pharetra pellentesque! Convallis imperdietfaucibus sociis suspendisse facilisi massa arcu sociis platea ornare; bibendum est aptent?Rhoncus condimentum non non fringilla ridiculus erat orci nascetur primis ultricies.  magna fames imperdiet porta sem pharetra tempor curae litora potenti!Cras sociis nulla dictumst, penatibus aliquet accumsan turpis sagittis praesent aliquam! Enimaliquam tortor venenatis; nibh a venenatis congue consequat; varius erat dignissim viverra.Augue eleifend aliquam placerat dui at, ac montes? Nec euismod mollis volutpat fusce fringilla. 
+keywords: [reproducibility, quarto, publishing]
+highlights: |
+  - Elsevier-specific; ignored by other templates
+  - One source, many journals
 ---
+
+```{r}
+#| include: false
+
+set.seed(556)
+
+# Generates a dummy.bib file using installed packages
+pkgs <- c("base", "BayesFactor","bayestestR","beeswarm", "bookdown","broom","Cairo","DESeq2")
+knitr::write_bib(pkgs, file = "dummy.bib")
+```
+
+```{r}
+#| echo: false
+
+library(lorem)
+
+ipsum_cite <- function(paragraphs = 3, sentences = 4, keys = paste0("R-", pkgs)) {
+  replicate(paragraphs, {
+    sents <- lorem::ipsum_words(sentences * 8) # or split lorem::ipsum()
+    raw_p <- as.character(lorem::ipsum(1, sentences = sentences))
+    # Split into sentences at periods
+    s_vec <- unlist(strsplit(raw_p, "(?<=\\.)\\s+", perl = TRUE))
+    
+    # Randomly inject a citation before the period in ~50% of sentences
+    s_cited <- vapply(s_vec, function(s) {
+      if (runif(1) > 0.5) {
+        cite <- paste0(" [@", sample(keys, 1), "].")
+        sub("\\.$", cite, s)
+      } else {
+        s
+      }
+    }, character(1))
+    
+    paste(s_cited, collapse = " ")
+  }) |> paste(collapse = "\n\n")
+}
+
+```
+
+
+# Introduction
+
+```{r}
+#| echo: false
+#| output: asis
+
+cat(ipsum_cite(paragraphs = 3, sentences = 10))
+```
+
+# Methods
+
+`r ipsum(2)`
+
+Equation with a cross-reference (@eq-model):
+
+$$
+y = \beta_0 + \beta_1 x + \varepsilon
+$$ {#eq-model}
+
+# Results
+
+See @fig-plot and @tbl-summary.
+
+```{r}
+#| label: fig-plot
+#| fig-cap: "A figure that gets journal-appropriate placement."
+#| echo: false
+plot(cars)
+```
+
+```{r}
+#| label: tbl-summary
+#| tbl-cap: "Summary table"
+#| echo: false
+knitr::kable(summary(cars))
+```
+
+
+
+## References
+
+
+
+
+
+
+
